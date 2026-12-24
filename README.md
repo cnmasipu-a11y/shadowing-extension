@@ -17,9 +17,6 @@
     <a href="https://microsoftedge.microsoft.com/addons/detail/bicfajbomgkcjncaojifeabfmincgdhi">
       <img src="https://img.shields.io/badge/Microsoft_Edge-官方商店安装-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Microsoft Edge Add-ons" />
     </a>
-    <a href="https://shadowing.pro/extension">
-      <img src="https://img.shields.io/badge/Firefox_128%2B-官网离线包-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox 离线包" />
-    </a>
     <a href="https://shadowing.pro/translate">
       <img src="https://img.shields.io/badge/资料翻译工作台-在线使用-0A58CA?style=for-the-badge&logo=googletranslate&logoColor=white" alt="多语言资料翻译工作台" />
     </a>
@@ -35,7 +32,7 @@
 
 <table>
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="33%">
       <a href="https://shadowing.pro/translate">
         <img src="./icon-app.png" alt="资料翻译工作台" width="42" height="42" /><br />
         <strong>多语言资料翻译工作台</strong>
@@ -43,7 +40,7 @@
       <sub>文字 / Word 附件 · 图片 OCR · 整本 PDF 双语 Word/PDF 导出</sub><br />
       <a href="https://shadowing.pro/translate">立即打开 ↗</a>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="33%">
       <a href="https://chromewebstore.google.com/detail/nbffegdmgendakloccbmnlohglnkeelo">
         <img src="./icon-chrome.svg" alt="Chrome Web Store" width="42" height="42" /><br />
         <strong>Chrome 应用商店</strong>
@@ -51,21 +48,13 @@
       <sub>Chrome / Arc / Brave 官方直装</sub><br />
       <a href="https://chromewebstore.google.com/detail/nbffegdmgendakloccbmnlohglnkeelo">前往商店 ↗</a>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="34%">
       <a href="https://microsoftedge.microsoft.com/addons/detail/bicfajbomgkcjncaojifeabfmincgdhi">
         <img src="./icon-edge.svg" alt="Microsoft Edge Add-ons" width="42" height="42" /><br />
         <strong>Microsoft Edge 商店</strong>
       </a><br />
       <sub>Edge 外接程序官方商店直装</sub><br />
       <a href="https://microsoftedge.microsoft.com/addons/detail/bicfajbomgkcjncaojifeabfmincgdhi">前往商店 ↗</a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://shadowing.pro/extension">
-        <img src="./icon-firefox.svg" alt="官网离线安装包" width="42" height="42" /><br />
-        <strong>Firefox &amp; 官网离线包</strong>
-      </a><br />
-      <sub>三端最新版 ZIP 与安装指引</sub><br />
-      <a href="https://shadowing.pro/extension">前往下载 ↗</a>
     </td>
   </tr>
 </table>
