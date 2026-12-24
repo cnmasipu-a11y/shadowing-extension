@@ -15,7 +15,21 @@
 | **Edge 插件商店** | https://microsoftedge.microsoft.com/addons/detail/bicfajbomgkcjncaojifeabfmincgdhi | Microsoft Edge 官方商店在线安装 |
 | **官网下载与离线包** | https://shadowing.pro/extension | 提供 Chrome、Edge、Firefox 最新版离线包与安装指引 |
 
----
+## ⚡ 算力支持 / 赞助商
+
+<table>
+  <tr>
+    <td width="116" align="center" valign="middle">
+      <a href="https://88api.net/sign-up?aff=LelS">
+        <img src="./88api-logo.png" alt="88API Token 聚合平台" width="88" height="88" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://88api.net/sign-up?aff=LelS"><strong>88API Token聚合平台</strong></a><br />
+      感谢 <strong>88API</strong> 赞助了本项目！一个 API Key 接入 Claude、GPT、Gemini、DeepSeek 等模型，以及图片、视频和语音模型。新用户送体验额度，充值比例 1:1。
+    </td>
+  </tr>
+</table>
 
 ## 核心能力展示
 
@@ -30,14 +44,6 @@
 | 图片与扫描页 OCR | Qwen Vision · Claude 视觉模型 |
 | 视频字幕逐句翻译 | Google Translation LLM · DeepSeek 备用 |
 | 四语 AI 语音转写 | Microsoft Azure Speech（英 / 西 / 德 / 法） |
-
----
-
-## 算力支持
-
-<a href="https://88api.net/sign-up?aff=LelS"><strong>88API Token 聚合平台</strong></a>
-
-感谢 **88API** 赞助本项目。一个 API Key 接入 Claude、GPT、Gemini、DeepSeek 等模型，以及图片、视频和语音模型。新用户送体验额度，充值比例 1:1。
 
 ---
 
